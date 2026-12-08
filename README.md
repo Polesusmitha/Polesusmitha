@@ -1,136 +1,198 @@
-<!-- ===================== HERO ===================== -->
+<!-- ===================== BANNER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6a11cb,50:2575fc,100:00c6ff&height=240&section=header&text=Pole%20Susmitha&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20%26%20ML%20Student%20%E2%80%A2%20Quantum%20%26%20IoT%20Explorer&descAlignY=60&descSize=17" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a88,100:8e2de2&height=230&section=header&text=Pole%20Susmitha&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20and%20ML%20Enthusiast%20%7C%20Quantum%20and%20IoT%20Explorer&descSize=18&descAlignY=62" width="100%" alt="banner" />
 
+<!-- Animated typing text -->
 <a href="https://github.com/Polesusmitha">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00C6FF&center=true&vCenter=true&width=720&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+Pole+Susmitha;Third-Year+B.Tech+CSE+(AI+%26+ML);Python+%7C+Java+%7C+SQL+%7C+Qiskit+%7C+Arduino;Building+practical%2C+reliable+applications+%F0%9F%9A%80" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=50&lines=Welcome+to+my+Digital+Space;AI+and+ML+Engineering+Student;Python+%7C+Java+%7C+SQL+%7C+Qiskit;Building+practical+reliable+applications" alt="typing" />
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/📍_Coimbatore,_India-2575fc?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🎓_Karunya_Institute_of_Technology-6a11cb?style=for-the-badge" />
-<img src="https://img.shields.io/badge/📊_CGPA-8.0-00c6ff?style=for-the-badge" />
+<!-- Link badges: edit the URLs if they change -->
+<a href="https://www.linkedin.com/in/pole-susmitha-981319339/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="mailto:polesusmitha@karunya.edu.in"><img src="https://img.shields.io/badge/EMAIL-REACH%20OUT-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://github.com/Polesusmitha"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-8e2de2?style=for-the-badge&logo=github&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://leetcode.com/u/polesusmitha/"><img src="https://img.shields.io/badge/LEETCODE-SOLVE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://www.hackerrank.com/profile/polesusmitha"><img src="https://img.shields.io/badge/HACKERRANK-PRACTICE-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://www.codechef.com/users/sushma_143"><img src="https://img.shields.io/badge/CODECHEF-COMPETE-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=2d2d2d" /></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Polesusmitha&label=Profile%20Views&color=2575fc&style=flat-square" />
-<img src="https://img.shields.io/github/followers/Polesusmitha?style=flat-square&logo=github&color=6a11cb" />
+<img src="https://komarev.com/ghpvc/?username=Polesusmitha&label=PROFILE%20VIEWS&color=8e2de2&style=for-the-badge&labelColor=2d2d2d" />
+<img src="https://img.shields.io/github/followers/Polesusmitha?label=FOLLOWERS&style=for-the-badge&color=0A66C2&labelColor=2d2d2d" />
 
 </div>
 
-<!-- ===================== ABOUT ===================== -->
+---
+
+<!-- ===================== ABOUT ME ===================== -->
 
 ## 👩‍💻 About Me
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
-I'm a third-year **Computer Science (AI & ML)** student with hands-on internship experience in **AI**, **Python development**, and **cybersecurity**. I like turning ideas into working prototypes, from quantum circuit simulations to sensor-driven Arduino systems, and I care about writing software that is **practical and reliable**.
-
-<!-- Edit the bullets below any time -->
-- 🔭 Exploring **AI/ML** and **quantum computing**
-- 🛠️ Building **IoT prototypes** with Arduino
-- 🎯 Looking for **software development / AI internship** opportunities
-- 🗣️ Fluent in **5 languages**: English, Telugu, Hindi, Tamil, Kannada
+```javascript
+const polesusmitha = {
+  name: "Pole Susmitha",
+  location: "Coimbatore, Tamil Nadu 📍",
+  education: {
+    degree: "B.Tech in CSE (AI and ML)",
+    year: "3rd Year",
+    college: "Karunya Institute of Technology and Sciences",
+    cgpa: 8.0
+  },
+  role: "Software Engineer | AI and ML Student",
+  currentFocus: [
+    "🧠 Machine Learning and AI",
+    "⚛️ Quantum Computing with Qiskit",
+    "🛡️ Cybersecurity Fundamentals",
+    "🚀 Building Practical, Reliable Applications"
+  ],
+  passions: [
+    "🔌 Building IoT Prototypes with Arduino",
+    "🧩 Problem Solving and Automation",
+    "📚 Continuous Learning",
+    "🤝 Community and Leadership (Rotaract)"
+  ],
+  languages: ["English", "Telugu", "Hindi", "Tamil", "Kannada"],
+  motto: "Build things that work, then make them better ✨",
+  funFact: "I speak 5 languages!",
+  lookingFor: [
+    "Internship Opportunities",
+    "Open Source Collaborations",
+    "Research Projects",
+    "Learning and Growth"
+  ]
+};
+```
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" align="center" valign="middle">
 
-| ⚡ Quick Facts | |
-|---|---|
-| 🎓 **Degree** | B.Tech CSE (AI & ML) |
-| 📅 **Year** | 3rd Year |
-| 🏫 **University** | Karunya Institute of Technology and Sciences |
-| 💼 **Internships** | 3 completed |
-| 📜 **Certifications** | 8 |
-| 🤝 **Club role** | Rotaract International Service Director |
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding" />
 
 </td>
 </tr>
 </table>
 
-<!-- ===================== TECH STACK ===================== -->
+### 🎯 What Makes Me Unique
 
-## 🛠️ Tech Stack
+- 🔀 **Broad foundation**: hands-on internships across **AI**, **Python development**, and **cybersecurity**
+- ⚛️ **Beyond the classroom**: quantum circuit simulation with Qiskit and sensor-based Arduino prototypes
+- ☁️ **Certified**: 8 certifications across Azure, Oracle, Red Hat, and Cisco
+- 🤝 **Leader**: International Service Director at Rotaract Club
+- 🗣️ **Multilingual**: comfortable in 5 languages
+
+---
+
+<!-- ===================== LEARNING JOURNEY ===================== -->
+
+## 🎯 Current Learning Journey
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,html,css,mysql,git,github,arduino&theme=dark" alt="skills" />
+### 🚀 Growing from Fundamentals to Advanced AI and Systems
 
-<br/><br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
+<table>
+<tr>
+<th align="center">📊 Core Topics</th>
+<th align="center">🧩 Advanced Topics</th>
+<th align="center">🎯 Next Steps</th>
+</tr>
+<tr>
+<td align="center">
+✅ Python and Java<br/>
+✅ SQL and MySQL<br/>
+✅ Data Structures and File Handling<br/>
+✅ Git and GitHub<br/>
+✅ Networking Basics
+</td>
+<td align="center">
+🔄 Machine Learning<br/>
+🔄 Quantum Computing<br/>
+🔄 Cybersecurity and Ethical Hacking<br/>
+🔄 Cloud (Azure)<br/>
+🔄 IoT with Arduino
+</td>
+<td align="center">
+📌 Bigger ML Projects<br/>
+📌 Open Source Contributions<br/>
+📌 Competitive Programming<br/>
+📌 Full-Stack Web Development<br/>
+📌 Internships
+</td>
+</tr>
+</table>
 
 </div>
 
-| Area | Technologies |
-|------|--------------|
-| 💻 **Programming** | Python, Java |
-| 🌐 **Web** | HTML, CSS |
-| 🗄️ **Databases** | SQL, MySQL |
-| 🧰 **Tools** | Git, GitHub |
-| ⚛️ **Emerging Tech** | Qiskit (Quantum Computing), Arduino (IoT) |
-| ☁️ **Cloud & Systems** | Microsoft Azure fundamentals, Red Hat System Administration, CCNA networking |
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+## 🛠️ Tech Stack and Tools
+
+<div align="center">
+
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🗄️ Databases
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+
+### ☁️ Cloud, Systems and Networking
+![Azure](https://img.shields.io/badge/AZURE-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Red Hat](https://img.shields.io/badge/RED%20HAT-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+![Cisco](https://img.shields.io/badge/CISCO-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+
+### ⚛️ Emerging Tech and Hardware
+![Qiskit](https://img.shields.io/badge/QISKIT-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
+![Arduino](https://img.shields.io/badge/ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+### 🔧 Tools and Platforms
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
 
 <!-- ===================== EXPERIENCE ===================== -->
 
-## 💼 Internship Journey
+## 💼 Internship Experience
 
-```text
-2025 ────────────────────────────────────────────────────────────▶
- Jan ─ Mar        Jun ─ Aug             Aug ─ Oct
-   🔐                🐍                    🤖
- Cisco            Mindenious             SmartEd
- Cybersecurity    Python Development     Artificial Intelligence
-```
+<div align="center">
 
-<details open>
-<summary><b>🤖 Artificial Intelligence Intern · SmartEd</b> <i>(Aug 2025 – Oct 2025)</i></summary>
+| Role | Organization | Duration | What I Did |
+|------|--------------|----------|------------|
+| 🤖 **AI Intern** | SmartEd | Aug – Oct 2025 | AI fundamentals, ML basics, prediction models, data processing |
+| 🐍 **Python Development Intern** | Mindenious (Virtual) | Jun – Aug 2025 | Automation programs, data structures, debugging and optimization |
+| 🔐 **Cybersecurity Intern** | Cisco (Virtual) | Jan – Mar 2025 | Network security, threat analysis, ethical-hacking fundamentals |
 
-- Applied AI fundamentals, machine-learning basics, and data-handling concepts
-- Explored AI-based tasks, Python tools, automation, prediction models, and data processing
+</div>
 
-</details>
-
-<details>
-<summary><b>🐍 Python Development Intern · Mindenious (Virtual)</b> <i>(Jun 2025 – Aug 2025)</i></summary>
-
-- Developed Python programs for problem-solving and automation; practiced data structures, functions, and file handling
-- Debugged, tested, and optimized code; built mini-projects and reusable programs
-
-</details>
-
-<details>
-<summary><b>🔐 Cybersecurity Intern · Cisco (Virtual)</b> <i>(Jan 2025 – Mar 2025)</i></summary>
-
-- Studied network security, threat analysis, cyber risk management, and vulnerability identification
-- Explored cybersecurity tools, ethical-hacking fundamentals, virtual labs, and safe networking practices
-
-</details>
+---
 
 <!-- ===================== PROJECTS ===================== -->
 
 ## 🚀 Featured Projects
 
-<!-- Replace each repository link with the direct URL once the repo is public -->
+<!-- Replace each link with the direct repository URL -->
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
 ### ⚛️ Simon's Algorithm
-A Python simulation using **Qiskit** to explore quantum circuits and **hidden-period recovery**.
+Python simulation using **Qiskit** to explore quantum circuits and hidden-period recovery.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white)
@@ -138,10 +200,10 @@ A Python simulation using **Qiskit** to explore quantum circuits and **hidden-pe
 [🔗 View Repository](https://github.com/Polesusmitha?tab=repositories)
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
 ### ❤️ Stress Detection System
-An **Arduino UNO** prototype using the **MAX30100** sensor to read heart rate and SpO₂, with live **LCD** output.
+**Arduino UNO** prototype with a **MAX30100** sensor for heart rate and SpO₂, with LCD output.
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![IoT](https://img.shields.io/badge/IoT-Sensors-orange?style=flat-square)
@@ -149,10 +211,10 @@ An **Arduino UNO** prototype using the **MAX30100** sensor to read heart rate an
 [🔗 View Repository](https://github.com/Polesusmitha?tab=repositories)
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="center">
 
 ### 💡 Intelligent Street Light
-An automated lighting prototype using **IR sensors** and an **LDR** that reacts to vehicle detection and ambient light.
+Automated lighting prototype using **IR sensors** and an **LDR** for vehicle and ambient-light response.
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Automation](https://img.shields.io/badge/Automation-Embedded-green?style=flat-square)
@@ -163,9 +225,112 @@ An automated lighting prototype using **IR sensors** and an **LDR** that reacts 
 </tr>
 </table>
 
-<!-- ===================== STATS ===================== -->
+---
 
-## 📊 GitHub Analytics
+<!-- ===================== CODING PROFILES ===================== -->
+
+## 💻 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/polesusmitha/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://www.hackerrank.com/profile/polesusmitha"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
+<a href="https://www.codechef.com/users/sushma_143"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+
+<br/><br/>
+
+<!-- LeetCode live stats card -->
+<a href="https://leetcode.com/u/polesusmitha/">
+  <img src="https://leetcode-stats-six.vercel.app/api?username=polesusmitha&theme=dark&font=Fira%20Code" alt="LeetCode stats" />
+</a>
+
+<br/><br/>
+
+<table>
+<tr>
+<th align="center">🟧 LeetCode</th>
+<th align="center">🟩 HackerRank</th>
+<th align="center">🟫 CodeChef</th>
+</tr>
+<tr>
+<td align="center">
+Problem solving<br/>
+Data structures and algorithms<br/>
+<a href="https://leetcode.com/u/polesusmitha/">View profile</a>
+</td>
+<td align="center">
+Python, Java, SQL practice<br/>
+Skill badges<br/>
+<a href="https://www.hackerrank.com/profile/polesusmitha">View profile</a>
+</td>
+<td align="center">
+Contests and ratings<br/>
+Competitive programming<br/>
+<a href="https://www.codechef.com/users/sushma_143">View profile</a>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+
+## 🏆 Achievements and Recognition
+
+<div align="center">
+
+<table>
+<tr>
+<th align="center">🏅 Achievements and Activities</th>
+<th align="center">📜 Certifications and Learning</th>
+</tr>
+<tr>
+<td valign="top">
+
+🏆 <b>HACKNEX National Hackathon 2026</b><br/>
+<sub>Certificate of Appreciation · Volunteer Service</sub>
+
+<br/><br/>
+
+🥇 <b>Digital Campus 2.0 on Google Cloud</b><br/>
+<sub>#HackSprint · Karunya University</sub>
+
+<br/><br/>
+
+🤝 <b>Rotaract Club</b><br/>
+<sub>International Service Director</sub>
+
+</td>
+<td valign="top">
+
+✅ Microsoft Azure AI Fundamentals<br/>
+✅ Microsoft Azure Data Fundamentals<br/>
+✅ Microsoft Azure Fundamentals<br/>
+✅ Oracle AI Database Certified Foundations Associate<br/>
+✅ Red Hat System Administration I (RH124)<br/>
+✅ CCNA: Introduction to Networks<br/>
+✅ Cybersecurity Essentials<br/>
+✅ Introduction to IoT and Digital Transformation
+
+</td>
+</tr>
+</table>
+
+### 🌐 Community and Events
+
+**HACKNEX National Hackathon 2026** · Volunteer and event support<br/>
+**Digital Campus 2.0 on Google Cloud** · Karunya University<br/>
+Active in campus communities | Always Learning and Sharing Knowledge
+
+</div>
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
+
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -178,56 +343,11 @@ An automated lighting prototype using **IR sensors** and an **LDR** that reacts 
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Polesusmitha&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="95%" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Polesusmitha&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Polesusmitha&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="activity" />
 
 </div>
 
-<!-- ===================== CERTIFICATIONS ===================== -->
-
-## 🏆 Certifications & Achievements
-
-<details open>
-<summary><b>📜 Certifications (8)</b></summary>
-
-| Provider | Certification |
-|----------|---------------|
-| ☁️ Microsoft | Azure AI Fundamentals |
-| ☁️ Microsoft | Azure Data Fundamentals |
-| ☁️ Microsoft | Azure Fundamentals |
-| 🗄️ Oracle | AI Database Certified Foundations Associate |
-| 🐧 Red Hat | System Administration I (RH124 - RHA) |
-| 🌐 Cisco | CCNA: Introduction to Networks |
-| 🔐 Cisco | Cybersecurity Essentials |
-| 📡 Cisco | Introduction to IoT and Digital Transformation |
-
-</details>
-
-### 🥇 Achievements & Activities
-
-- 🏅 **HACKNEX National Hackathon 2026**: Certificate of Appreciation for volunteer service and event support
-- 🏅 **Digital Campus 2.0 on Google Cloud**: Certificate of Participation in #HackSprint, Karunya University
-- 🤝 **Rotaract Club**: International Service Director, leading collaborative club activities
-
-<!-- ===================== LEARNING + COLLAB ===================== -->
-
-## 🌱 Currently Learning
-
-<!-- Update this list as you pick up new skills -->
-![AI/ML](https://img.shields.io/badge/Machine_Learning-in_progress-2575fc?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Quantum](https://img.shields.io/badge/Quantum_Computing-exploring-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-![Security](https://img.shields.io/badge/Cybersecurity-learning-D14836?style=for-the-badge&logo=hackthebox&logoColor=white)
-![SQL](https://img.shields.io/badge/Advanced_SQL-practicing-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-## 🤝 Open to Collaborate On
-
-- 🌐 Open-source projects
-- 🔬 Research projects
-- 💼 Internships and software development roles
-- 💡 Startup ideas
+---
 
 <!-- ===================== CONNECT ===================== -->
 
@@ -235,14 +355,19 @@ An automated lighting prototype using **IR sensors** and an **LDR** that reacts 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/pole-susmitha-981319339/"><img src="https://img.shields.io/badge/LinkedIn-Pole_Susmitha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:polesusmitha@karunya.edu.in"><img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Polesusmitha"><img src="https://img.shields.io/badge/GitHub-Polesusmitha-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+### 🤝 Open to internships, open-source work, and research collaborations
+
+<a href="https://www.linkedin.com/in/pole-susmitha-981319339/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="mailto:polesusmitha@karunya.edu.in"><img src="https://img.shields.io/badge/EMAIL-REACH%20OUT-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://github.com/Polesusmitha"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-8e2de2?style=for-the-badge&logo=github&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://leetcode.com/u/polesusmitha/"><img src="https://img.shields.io/badge/LEETCODE-SOLVE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://www.hackerrank.com/profile/polesusmitha"><img src="https://img.shields.io/badge/HACKERRANK-PRACTICE-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=2d2d2d" /></a>
+<a href="https://www.codechef.com/users/sushma_143"><img src="https://img.shields.io/badge/CODECHEF-COMPETE-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=2d2d2d" /></a>
 
 <br/><br/>
 
 *"Build things that work, then make them better."* ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a88,100:8e2de2&height=120&section=footer" width="100%" />
 
 </div>
